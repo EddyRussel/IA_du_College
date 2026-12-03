@@ -1,17 +1,17 @@
-# P2 — Parle à l'IA du Collège
+#Parle à l'IA du Collège
 
 Chat avec un LLM **local** (Ollama) + zone « Tester les limites » (hallucinations, biais, raisonnement).
 
 **Stack :** React + Vite + Tailwind • Node + Express • Ollama (llama3.2:3b) • Docker Compose
 
 ## Lancer
-Option A — Ollama installé sur Windows (recommandé, utilise le GPU) :
+Option A , Ollama installé sur Windows (recommandé, utilise le GPU) :
 ```bash
 ollama pull llama3.2:3b
 cd server && npm install && npm run dev     # :4002
 cd client && npm install && npm run dev     # :5172
 ```
-Option B — tout dans Docker :
+Option B , tout dans Docker :
 ```bash
 docker compose up --build -d
 docker compose exec ollama ollama pull llama3.2:3b   # une seule fois (~2 Go)
